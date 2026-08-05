@@ -17,7 +17,7 @@ and deployment as a containerized REST API.
 Enter a customer profile and see the churn risk update in real time, with example
 presets, feature importance, and the API request format.
 
-![Churn Predictor demo](demo.png)
+![Churn Predictor demo](demo.png.png)
 
 ## Overview
 
