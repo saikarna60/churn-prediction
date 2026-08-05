@@ -10,6 +10,15 @@ and deployment as a containerized REST API.
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.104-teal)
 ![Docker](https://img.shields.io/badge/Docker-ready-blue)
 
+## 🔗 Live Demo
+
+**[▶ Try the interactive demo](https://saikarna60.github.io/churn-prediction/)**
+
+Enter a customer profile and see the churn risk update in real time, with example
+presets, feature importance, and the API request format.
+
+![Churn Predictor demo](demo.png)
+
 ## Overview
 
 This project compares several classifiers (Logistic Regression, Random Forest, and a
