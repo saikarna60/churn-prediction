@@ -1,8 +1,8 @@
 """Central configuration for the churn-prediction pipeline."""
 from pathlib import Path
 
-# Project paths
-ROOT_DIR = Path(__file__).resolve().parent.parent
+# Project paths (files live at repo root)
+ROOT_DIR = Path(__file__).resolve().parent
 DATA_DIR = ROOT_DIR / "data"
 MODEL_DIR = ROOT_DIR / "models"
 MODEL_DIR.mkdir(exist_ok=True)
